@@ -107,6 +107,12 @@ GOOGLE_CLIENT_REDIRECT="${APP_URL}/auth/google/callback"
 ### Run Project     
 - php artisan serve (On code editor project directory Terminal)  
 
+<hr/>  
+
+```
+Email : superadmin@gmail.com
+Password : 12345678
+```  
 <hr/>
 
 👨‍💻 Author
